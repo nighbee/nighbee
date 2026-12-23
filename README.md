@@ -8,8 +8,6 @@ Looking for a Go team where I can own features end to end and keep growing.
 
 **Available immediately** · office, hybrid or remote · Kazakh (native), Russian (C2), English (C1)
 
-📄 **[CV (PDF, English)](./ToktassinAlmaz_Golang_CV.pdf)**
-
 ## Experience
 
 **Backend Developer (Contract)**, independent contracts · Feb 2025 – Oct 2026 · remote, Almaty
